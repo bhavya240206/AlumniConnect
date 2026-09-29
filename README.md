@@ -8,7 +8,7 @@
 <img width="1907" height="979" alt="image" src="https://github.com/user-attachments/assets/53e161d6-59fd-4f39-8afc-c44a24b8d28a" />
 <img width="1919" height="962" alt="image" src="https://github.com/user-attachments/assets/5fcdf468-6bdf-4b22-a65a-a32b607741fc" />
 <img width="1912" height="965" alt="image" src="https://github.com/user-attachments/assets/5530603c-2219-4dc7-9938-18c741d0a797" />
-Alumni-Connect
+**Alumni-Connect**
 Alumni Connect is an interactive web-based platform designed to bridge the gap between students and alumni. The system allows administrators to post and manage courses or announcements dynamically, while users can explore and interact with the shared content in a responsive, user-friendly interface.
 
 ✨ Key Features:
